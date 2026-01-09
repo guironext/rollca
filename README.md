@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ROLLCA BIO - Site E-commerce
 
-## Getting Started
+Site web e-commerce pour la vente de jus et repas ivoiriens bio sous la marque ROLLCA BIO.
 
-First, run the development server:
+## Fonctionnalités
+
+### Section Publique
+- **Catalogue de produits** : Affichage des jus et repas avec images, descriptions et prix
+- **Filtrage par catégorie** : Jus ou Repas
+- **Panier d'achat** : Ajout, modification et suppression d'articles
+- **Passage de commande** : Formulaire de commande avec informations de livraison
+
+### Section Administrateur
+- **Authentification** : Connexion sécurisée pour l'administration
+- **Gestion des produits** : Ajout, modification et suppression de produits
+- **Gestion des commandes** : Visualisation de toutes les commandes passées
+
+## Installation
+
+```bash
+npm install
+```
+
+## Démarrage
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Accès Administrateur
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **URL** : `/admin/login`
+- **Email** : `guirogerard@gmail.com`
+- **Mot de passe** : `Guiro@admin`
 
-## Learn More
+## Structure du Projet
 
-To learn more about Next.js, take a look at the following resources:
+- `app/page.tsx` - Page d'accueil avec catalogue
+- `app/checkout/page.tsx` - Page de commande
+- `app/admin/login/page.tsx` - Page de connexion admin
+- `app/admin/dashboard/page.tsx` - Dashboard administrateur
+- `app/components/` - Composants réutilisables (Navbar, Cart, ProductCard)
+- `app/context/CartContext.tsx` - Contexte React pour le panier
+- `app/data/products.ts` - Données initiales des produits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Technologies
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- Lucide React (icônes)
